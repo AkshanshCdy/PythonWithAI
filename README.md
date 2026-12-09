@@ -1,14 +1,2 @@
 
-<h1>Akshansh Chaudhary</h1>
-
-<p>Student | Python Developer | AI Enthusiast</p>
-
-<p>
-Interested in Python development, artificial intelligence,
-and building practical software solutions.
-</p>
-
-<p>
-Exploring AI integration, automation, and new technologies
-through coding and hands-on projects.
-</p>
+ <h2 align="center">Akshansh Chaudhary</h2> <p align="center">Student | Python & AI Developer</p> <p align="center">Exploring AI integration, automation and software development.</p> <p align="center"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> </p>
