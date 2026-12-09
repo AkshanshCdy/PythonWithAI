@@ -4,7 +4,7 @@
 </h1>
 
 <h3 align="center">
-  Student | Python Developer | AI Enthusiast
+  Student | AI Enthusiast
 </h3>
 
 <p align="center">
