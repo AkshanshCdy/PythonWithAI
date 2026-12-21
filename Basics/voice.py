@@ -8,6 +8,7 @@ def speak(text):
     engine.say(text)
     engine.runAndWait()
 
+
 recognizer = sr.Recognizer()
 
 with sr.Microphone() as source:
